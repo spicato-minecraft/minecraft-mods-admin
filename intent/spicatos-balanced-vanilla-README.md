@@ -31,7 +31,7 @@ These Active mods in Spicato's Vanilla do not have a public Minecraft 26.3 file 
 
 The public project at `modrinth.com/mod/stackables` is someone else's 1.20 mod. This pack uses the project id above.
 
-Villager Trade Rebalance is still `0.1.0-SNAPSHOT` in Spicato's Vanilla. Crafting Recipe Updates has no `spicato-minecraft` repo and no `MODRINTH_ID`.
+Villager Trade Rebalance is still `0.1.0-SNAPSHOT` in Spicato's Vanilla. Crafting Recipe Updates is [spicato-minecraft/crafting_recipe_updates](https://github.com/spicato-minecraft/crafting_recipe_updates) and has no `MODRINTH_ID` yet.
 
 Villager Self Defense is pinned to `26.3-1.3.0`, the Spicato's Vanilla jar. `26.3-1.4.0` is already public.
 
